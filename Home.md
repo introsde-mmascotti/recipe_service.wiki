@@ -3,7 +3,7 @@ This is the frontend webservice for creating, updating and finding recipes.
 It relies on the [Recipe Storage Service](https://github.com/introsde-mmascotti/recipe_storage_service).
 #Objects
 The Recipe Service uses the objects defined by the 
-[Recipe Storage Service](https://github.com/introsde-mmascotti/recipe_storage_service/wiki/Recipe-Storage-Service#the-objects).
+[Recipe Storage Service](https://github.com/introsde-mmascotti/recipe_storage_service/wiki#objects).
 
 #Methods
 ``` List<Recipe> findRecipe(String search_item, String author) ```  
