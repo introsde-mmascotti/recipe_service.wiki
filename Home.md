@@ -1,6 +1,10 @@
 #Recipe service
 This is the frontend webservice for creating, updating and finding recipes. 
 It relies on the [Recipe Storage Service](https://github.com/introsde-mmascotti/recipe_storage_service).
+
+## WSDL location
+``` https://isdemm-recipe-service.herokuapp.com?wsdl ```  
+
 #Objects
 The Recipe Service uses the objects defined by the 
 [Recipe Storage Service](https://github.com/introsde-mmascotti/recipe_storage_service/wiki#objects).
